@@ -19,3 +19,5 @@ Aplicación de mensajería, llamadas y transferencia de archivos para Android di
 1. Ve a la sección **Releases** (en la barra derecha o [haz clic aquí](../../releases/latest)).
 2. Descarga el archivo `.apk` de la última versión disponible.
 3. Ábrelo en tu teléfono Android y, si el sistema lo solicita, autoriza la instalación desde fuentes desconocidas para tu navegador o gestor de archivos.
+
+   🌐 **Sitio web oficial:** https://lightcoral-turtle-139270.hostingersite.com
