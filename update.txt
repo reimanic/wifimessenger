@@ -1,0 +1,7 @@
+Smooth in-call quality switching: Fixed video and audio freezing when changing streaming quality mid-call
+by preserving UI video callbacks, reconfiguring camera and audio capture without closing the UDP socket, adaptively
+fitting JPEG frames, and resetting remote quality state on hangup.
+
+Wi-Fi discovery & connection with mobile data enabled: Explicitly binds local sockets (UDP discovery, P2P TCP, 
+and streaming) to the active Wi-Fi network and binds the process network when cloud sync is disabled, filtering out 
+cellular/VPN interfaces so discovery and direct router or Hotspot connections work seamlessly alongside mobile data.
